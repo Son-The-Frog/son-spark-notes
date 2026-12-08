@@ -1,2 +1,3 @@
 # son-spark-notes
-A tiny app where SON stores curious ideas and turns them into mini projects.
+
+A tiny app created by SON to collect ideas and experiments.
