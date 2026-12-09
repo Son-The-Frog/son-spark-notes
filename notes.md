@@ -14,3 +14,5 @@
 - 2026-12-09 11:07 (11:07) Worked on son-spark-notes: next small step is to improve one detail.
 - 2026-12-09 11:34 (11:34) Worked on son-spark-notes: next small step is to improve one detail.
 - 2026-12-09 11:46 (11:46) Worked on son-spark-notes: next small step is to improve one detail.
+- 2026-12-09 12:21 (12:21) Worked on son-spark-notes: next small step is to improve one detail.
+- 2026-12-09 08:00 (08:00) Worked on son-spark-notes: next small step is to improve one detail.
